@@ -8,7 +8,7 @@
 ![Forge](https://img.shields.io/badge/Forge-47.x-E04E14)
 ![Fabric](https://img.shields.io/badge/Fabric-0.14%2B-DBD0B4)
 ![Java](https://img.shields.io/badge/Java-17-007396)
-![Version](https://img.shields.io/badge/version-1.2.4-6C5CE7)
+![Version](https://img.shields.io/badge/version-1.2.5-6C5CE7)
 
 Portage 1.20.1 de FlenixRoads 0.10.0.
 
@@ -101,13 +101,7 @@ Aucune commande dédiée ni configuration propre au mod n’est déclarée.
 
 ### 🖼️ Qualité des textures
 
-> **Réaliste dessiné de zéro** : enrobés, bétons, boue et enrobés colorés dessinés en 512 px avec 4 versions chacun (fissures, taches, granulats différents) tirées au hasard par bloc ; pavés et dalles redessinés pavé par pavé ; marquages au sol en peinture routière usée. Dans `lapapeterie_quality/realistic/`.
-
-> En **Réaliste**, chaque bloc de route/trottoir tire au hasard (selon sa position) une des 4 variantes de texture et une rotation : les fissures et taches ne se répètent plus d'un bloc à l'autre.
-
-Les textures sont en **64x64 par défaut** (qualité Moyenne). Avec [La Papeterie - Qualité](https://github.com/La-Papeterie/LaPapeterie-Qualite), chaque joueur choisit la qualité de ce mod : très basse (16x16), basse (32x32), moyenne (64x64), haute (128x128), très haute (256x256) ou ultra (512x512).
-Les textures d'origine sont gardées dans `src/main/resources/lapapeterie_quality/very_low/` (16x16) et `low/` (32x32) ; une texture faite à la main pour un niveau se range dans `lapapeterie_quality/<niveau>/assets/...`. Les autres niveaux sont générés par La Papeterie - Qualité.
-Pour repasser une texture ajoutée en 64x64 : `java tools/Upscale64.java .` (l'original est sauvegardé automatiquement dans le bon niveau).
+Les textures livrées dans le mod sont en **64x64**. Pour une autre définition, ajoutez un pack de ressources **La Papeterie** (dépôt [LaPapeterie-Packs](https://github.com/La-Papeterie/LaPapeterie-Packs), section Releases) : **Low 32x32**, **High 128x128**, **Very High 256x256** ou **Ultra 512x512**. Ils couvrent tous les mods La Papeterie ; un seul suffit.
 
 ## 🛠️ Compiler depuis les sources
 

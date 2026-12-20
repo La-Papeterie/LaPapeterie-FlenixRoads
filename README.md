@@ -48,6 +48,7 @@ Portage 1.20.1 de FlenixRoads 0.10.0.
 
 ### 🎨 Peintures et marquages
 - Lignes simples (4), lignes doubles (2), pictogrammes, grand marquage, lettres et chiffres au sol.
+- Marquages français orientables (1.2.6) : passage piéton, stop, cédez-le-passage, flèches combinées, rabattement, demi-tour, ralentisseur, STOP, BUS, TAXI, LIVRAISON, 20, 30, 50, borne de recharge, zébras, chevrons, zigzag de bus, traversée vélo, pointillés et angles de stationnement. Découpe à la scie à pierre (colorant blanc ; jaune pour le zigzag).
 - Les marquages suivent la surface et la pente de la route et disparaissent avec leur support.
 
 ### 🧰 Outils

@@ -169,6 +169,10 @@ public class FlenixRoads {
         for (String s : new String[] {"2345", "6789", "abcd", "efgh", "ijkl", "mnop", "qrst", "uvwx", "yz01", "misc"})
             paint("icon_letters_" + s, PaintBlock.Kind.ICON, "iconletters" + s);
 
+        // Marquages français (tools/gen_markings.js)
+        for (String s : new String[] {"crossing", "arrow", "merge", "word", "speed", "area", "parking"})
+            paint("marking_" + s, PaintBlock.Kind.ICON, "marking" + s);
+
         // --- Tools (FRItems) ---
         PNEUMATIC_DRILL = reg(Registries.ITEM, "pneumatic_drill", () -> new Item(new Item.Properties().stacksTo(1)));
         TARMAC_CUTTER = reg(Registries.ITEM, "tarmac_cutter", () -> new Item(new Item.Properties().stacksTo(1)));

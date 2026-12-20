@@ -2,6 +2,11 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 20/12/2026 - Yahiito - 1.2.6 : marquages au sol français
+
+- 7 blocs de peinture `marking_*` (28 marquages orientables), traductions fr/en, recettes. Textures générées par `node tools/gen_markings.js`.
+- Non testé en jeu. Packs : textures `marking{crossing,arrow,merge,word,speed,area,parking}_0..15` (`_1..3` = `_0` tourné de 90° horaire).
+
 ## Reprise du journal (historique récent tiré de git)
 
 - 15/12/2026 - Yahiito : FlenixRoads 1.2.5 : textures 64x64 seulement, les autres définitions passent par les packs La Papeterie

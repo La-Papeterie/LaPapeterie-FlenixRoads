@@ -2,6 +2,10 @@
 
 Entrées les plus récentes en haut. Voir `CLAUDE.md` : lire après chaque pull, compléter après chaque push.
 
+## 21/12/2026 - Documentation (Yahiito, avec Claude)
+
+- README : la suite présente La Papeterie - Quality of Life à la place des cinq mods réunis (Multimédia, PersoManager, Économie, Véhicules, Temps). Aucun changement de code.
+
 ## 20/12/2026 - Yahiito - 1.2.6 : marquages au sol français
 
 - 7 blocs de peinture `marking_*` (28 marquages orientables), traductions fr/en, recettes. Textures générées par `node tools/gen_markings.js`.
